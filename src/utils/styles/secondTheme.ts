@@ -25,6 +25,7 @@ const secondTheme:Theme = {
    equelBg:"#C85402",
    consoleBg:"#D2CDCD",
    clicked:"#C85402",
+   display:"#EEEEEE",
   },
 };
 

@@ -25,6 +25,7 @@ const thirdTheme:Theme = {
    equelBg:"#00DED0",
    consoleBg:"#1E0936",
    clicked:"#00DED0",
+   display:"#1E0936",
   },
 };
 

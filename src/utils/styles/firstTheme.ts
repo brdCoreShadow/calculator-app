@@ -25,6 +25,7 @@ const firstTheme: Theme = {
     equelBg: "#D03F2F",
     consoleBg:"#242D44",
     clicked:"#D03F2F",
+    display:"#181F33",
   },
 };
 

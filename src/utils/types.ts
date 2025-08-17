@@ -37,5 +37,6 @@ export interface Theme {
       equelBg: string;
       consoleBg:string;
       clicked:string;
+      display:string;
     };
 }
