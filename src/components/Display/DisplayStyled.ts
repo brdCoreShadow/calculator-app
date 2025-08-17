@@ -3,6 +3,8 @@ import styled from "@emotion/styled";
 export const DisplayCon = styled.div`
 width: 100%;
 
+margin-bottom: 24px;
+
 padding-top: 28px;
 padding-bottom: 22px;
 padding-right: 24px;

@@ -40,3 +40,9 @@ export interface Theme {
       display:string;
     };
 }
+
+export interface ICalculator {
+    handleTask: (content:string)=>void;
+    task:string[];
+    handleDelTask:()=>void;
+}

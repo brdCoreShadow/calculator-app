@@ -79,4 +79,8 @@ export const ConsoleBtn = styled.button<IBtnStyled>`
 
     border-radius: 50%;
   }
+
+  &:hover,&:focus,&:active{
+    cursor: pointer;
+  }
 `;
