@@ -3,6 +3,8 @@ import styled from "@emotion/styled";
 export const AppCon = styled.div`
 min-width: 325px;
 
+background-color: ${({theme}) => theme.colors?.body};
+
 @media (min-width: 1280px){
     max-width: 1280px;
 
