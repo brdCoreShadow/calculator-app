@@ -5,12 +5,10 @@
       "@/*": ["src/*"]
     },
     "jsx": "react-jsx",
-
     "module": "ESNext",
     "moduleResolution": "bundler",
     "allowImportingTsExtensions": true,
-    "noEmit": true, 
-
+    "noEmit": true,
     "target": "ESNext",
     "strict": true,
     "esModuleInterop": true,
