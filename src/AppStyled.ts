@@ -1,14 +1,19 @@
 import styled from "@emotion/styled";
 
 export const AppCon = styled.div`
-min-width: 325px;
+  min-width: 325px;
+  height: 100vh;
 
-background-color: ${({theme}) => theme.colors?.body};
+  align-content: center;
 
-@media (min-width: 1280px){
-    max-width: 1280px;
+  background-color: ${({ theme }) => theme.colors?.body};
+
+  @media (min-width: 1280px) {
+    max-width:100%;
+
+    align-content: center;
 
     margin-left: auto;
     margin-right: auto;
-}
-`
+  }
+`;

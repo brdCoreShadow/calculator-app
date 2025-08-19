@@ -45,4 +45,7 @@ export interface ICalculator {
     handleTask: (content:string)=>void;
     task:string[];
     handleDelTask:()=>void;
+    calculated:number;
+    handleReset:()=>void;
+    handleEquil:()=>void;
 }

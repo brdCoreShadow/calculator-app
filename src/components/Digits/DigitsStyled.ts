@@ -5,24 +5,40 @@ export const DigitsList = styled.ul`
   grid-template-columns: repeat(4, 1fr);
   gap: 13px;
 
- 
+  margin-bottom: 12px;
 
   & > li {
-    padding-top: 13px;
+    padding-top: 11px;
     padding-bottom: 11px;
     padding-left: 10px;
     padding-right: 10px;
 
     text-align: center;
-    align-content: center;
 
     background-color: ${({ theme }) => theme.colors.btnBg};
 
     border-radius: 6px;
 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+    transition: opacity 0.3s;
+
+    &:hover,
+    &:focus,
+    &:active {
+      cursor: pointer;
+
+      opacity: 0.7;
+
+      transition: opacity 0.3s;
+    }
+
     & > button {
       width: 100%;
       height: 100%;
+
+      align-content: center;
+      text-transform: uppercase;
 
       font-size: 32px;
       letter-spacing: -0.53px;
@@ -36,6 +52,8 @@ export const DigitsList = styled.ul`
       &:focus,
       &:active {
         cursor: pointer;
+
+        opacity: 0.7;
       }
     }
 

@@ -1,9 +1,9 @@
 import { ICalculator } from "@/utils/types";
 import * as SC from "./DisplayStyled"
 
-const Display:React.FC<Partial <ICalculator>> = ({task}) => {
+const Display:React.FC<Partial <ICalculator>> = ({task, calculated}) => {
     
-    const displayTaks = task!.length === 0 ? 0 : task!.join("")
+    const displayTaks = task!.length === 0 ? calculated : task!.join("")
     
     return ( 
         <SC.DisplayCon>

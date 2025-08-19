@@ -91,7 +91,7 @@ const del = () => {
         </button>
       </li>
       <li>
-        <button data-content="x" onClick={clickTask}>
+        <button data-content="*" onClick={clickTask}>
           x
         </button>
       </li>
